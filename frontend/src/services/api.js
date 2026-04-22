@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:5001/api', // local dev backend
+  baseURL: import.meta.env.VITE_API_URL || 'https://student-login-page-1.onrender.com/api', 
 });
 
 // Interceptor to add JWT token to requests
