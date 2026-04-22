@@ -1,0 +1,24 @@
+# SYSTEM REQUIREMENTS
+- Node.js (v14+ recommended)
+- MongoDB (Running locally or a MongoDB Atlas URI)
+
+# BACKEND REQUIREMENTS (Node.js + Express)
+Dependencies installed in /backend :
+- express         (Web framework)
+- mongoose        (MongoDB object modeling)
+- bcrypt          (Password hashing)
+- jsonwebtoken    (JWT for authentication)
+- cors            (Cross-Origin Resource Sharing)
+- dotenv          (Environment variable management)
+- nodemon         (Optional - Development hot reloading)
+
+# FRONTEND REQUIREMENTS (React + Vite)
+Dependencies installed in /frontend :
+- react           (UI Library)
+- react-dom       (DOM rendering)
+- react-router-dom(Client-side page routing)
+- axios           (HTTP client for API requests)
+
+# ROOT DEV-ENVIRONMENT REQUIREMENTS
+Dependencies installed in root / :
+- concurrently    (Running frontend and backend simultaneously via `npm run dev`)
